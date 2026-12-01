@@ -1,3 +1,5 @@
+### Archived for reference. Initial framework draft has failed. Another from 0 attempt is coming using the reference codebase as inspiration for what not to build.
+
 # GangsterClub Online
 
 > **Alpha** · v0.1.1
